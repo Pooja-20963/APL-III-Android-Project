@@ -1,0 +1,127 @@
+.pharma-register-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(to right, #e0f7fa, #01579b);
+    font-family: "Segoe UI", sans-serif;
+}
+
+
+/* Container */
+
+.pharma-register-container {
+    width: 100%;
+    max-width: 450px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    box-sizing: border-box;
+    margin: 50px auto;
+}
+
+
+/* Logo */
+
+.pharma-register-logo-box {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.pharma-register-logo-box img {
+    width: 70px;
+    height: auto;
+}
+
+
+/* Form Box */
+
+.pharma-register-form-box h2 {
+    text-align: center;
+    color: #01579b;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+
+/* Form Group */
+
+.pharma-register-group {
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.pharma-register-group label {
+    display: block;
+    color: #333;
+    font-weight: 500;
+    margin-bottom: 4px;
+    font-size: 14px;
+}
+
+.pharma-register-group input,
+.pharma-register-group textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.pharma-register-group textarea {
+    resize: vertical;
+}
+
+
+/* Toggle Icon */
+
+.pharma-register-toggle {
+    position: absolute;
+    top: 34px;
+    right: 10px;
+    color: #0288d1;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+
+/* Button */
+
+button {
+    width: 100%;
+    background-color: #0288d1;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #0277bd;
+}
+
+
+/* Login Link */
+
+.pharma-register-login-link {
+    text-align: center;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+.pharma-register-login-link span {
+    color: #01579b;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.pharma-register-login-link span:hover {
+    text-decoration: underline;
+}

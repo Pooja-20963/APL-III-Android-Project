@@ -1,0 +1,168 @@
+/* Unique CSS for Admin Request Page */
+
+.adminreq-body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+
+/* Header Styling */
+
+
+/* Header Styling */
+
+.adminreq-header {
+    background: linear-gradient(to right, #00ffff, #42878f, #4169e1);
+    height: 70px;
+    /* fixed height for visual balance */
+    display: flex;
+    /* allows vertical and horizontal centering */
+    align-items: center;
+    /* center vertically */
+    justify-content: center;
+    /* center horizontally */
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    position: relative;
+    z-index: 2;
+    margin: 0;
+    /* remove default margin if any */
+    border-radius: 6px;
+    /* optional: smooth edges */
+}
+
+
+/* Action Buttons */
+
+.adminreq-action-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    /* Space between buttons */
+}
+
+.adminreq-action-buttons button {
+    padding: 6px 10px;
+    /* Reduced size */
+    width: 80px;
+    /* Set fixed width so both buttons align neatly */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.2s ease;
+}
+
+.adminreq-accept-btn {
+    background-color: #4caf50;
+    color: white;
+}
+
+.adminreq-accept-btn:hover {
+    background-color: #43a047;
+}
+
+.adminreq-deny-btn {
+    background-color: #f44336;
+    color: white;
+}
+
+.adminreq-deny-btn:hover {
+    background-color: #d32f2f;
+}
+
+
+/* Search Bar Styling */
+
+.adminreq-search-container {
+    text-align: center;
+    margin: 20px 0;
+    position: relative;
+    z-index: 1;
+}
+
+.adminreq-search-container input {
+    width: 50%;
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #4169e1;
+    border-radius: 5px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.adminreq-search-container input:focus {
+    border-color: #00bfff;
+    box-shadow: 0 0 5px rgba(0, 191, 255, 0.5);
+}
+
+
+/* Table Container */
+
+.adminreq-table-container {
+    width: 95%;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    overflow-x: auto;
+}
+
+
+/* Table Styling */
+
+.adminreq-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.adminreq-table th,
+.adminreq-table td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.adminreq-table th {
+    background: #4169e1;
+    color: white;
+    font-size: 17px;
+}
+
+.adminreq-table tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+.adminreq-table tr:hover {
+    background-color: #e6f2ff;
+    cursor: pointer;
+}
+
+
+/* Status Colors */
+
+.adminreq-status {
+    font-weight: bold;
+}
+
+.adminreq-status-pending {
+    color: orange;
+}
+
+.adminreq-status-accepted {
+    color: green;
+}
+
+.adminreq-status-denied {
+    color: red;
+}
+
+
+/* Action Buttons */

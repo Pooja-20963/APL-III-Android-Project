@@ -1,0 +1,109 @@
+/* Unique CSS for Medicine View Page */
+
+.medview-body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Header Styling */
+
+.medview-header {
+    background: linear-gradient(to right, #00ffff, #42878f, #4169e1);
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    position: relative;
+    z-index: 2;
+    margin: 0;
+    border-radius: 6px;
+}
+
+
+/* Search Bar Styling */
+
+.medview-search-container {
+    text-align: center;
+    margin: 20px 0;
+    position: relative;
+    z-index: 1;
+}
+
+.medview-search-container input {
+    width: 50%;
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #4169e1;
+    border-radius: 5px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.medview-search-container input:focus {
+    border-color: #00bfff;
+    box-shadow: 0 0 5px rgba(0, 191, 255, 0.5);
+}
+
+
+/* Table Container */
+
+.medview-table-container {
+    width: 95%;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    overflow-x: auto;
+}
+
+
+/* Table Styling */
+
+.medview-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.medview-table th,
+.medview-table td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.medview-table th {
+    background: #4169e1;
+    color: white;
+    font-size: 17px;
+}
+
+.medview-table tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+.medview-table tr:hover {
+    background-color: #e6f2ff;
+    cursor: pointer;
+}
+
+
+/* Responsive Styling */
+
+@media (max-width: 768px) {
+    .medview-search-container input {
+        width: 80%;
+    }
+    .medview-table th,
+    .medview-table td {
+        font-size: 14px;
+    }
+}

@@ -1,0 +1,154 @@
+.pharma-admin-body {
+    display: flex;
+    height: 100vh;
+    background-color: #f4f9ff;
+    font-family: "Segoe UI", sans-serif;
+}
+
+
+/* Sidebar */
+
+
+/* Sidebar */
+
+.pharma-admin-sidebar {
+    width: 250px;
+    background: linear-gradient(to bottom, #00d4d4, #0066cc);
+    color: white;
+    padding: 40px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    /* border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px; */
+    box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.pharma-admin-sidebar h2 {
+    text-align: center;
+    width: 100%;
+    font-size: 22px;
+    font-weight: bold;
+    /* margin-bottom: 35px; */
+    color: #fff;
+}
+
+.pharma-admin-sidebar ul {
+    list-style: none;
+    padding: 0;
+    width: 100%;
+}
+
+.pharma-admin-sidebar ul li {
+    padding: 14px 30px;
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.pharma-admin-sidebar ul li:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    transform: translateX(5px);
+}
+
+.pharma-admin-sidebar ul li i {
+    /* margin-right: 15px; */
+    font-size: 18px;
+}
+
+
+/* Main Content */
+
+.pharma-admin-main {
+    flex: 1;
+    padding: 30px;
+    background-color: #f9fcff;
+    position: relative;
+}
+
+.pharma-admin-title {
+    font-size: 28px;
+    font-weight: bold;
+    color: #004aad;
+}
+
+
+/* Modals */
+
+.pharma-admin-modal {
+    display: block;
+    position: fixed;
+    top: 50%;
+    left: 60%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    padding: 30px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    border-radius: 10px;
+    width: 400px;
+}
+
+.pharma-admin-modal h3 {
+    /* margin-bottom: 20px; */
+    color: #004aad;
+    text-align: center;
+}
+
+.pharma-admin-modal input,
+.pharma-admin-modal textarea,
+.pharma-admin-modal select {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.pharma-admin-modal button {
+    background-color: #004aad;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.pharma-delete-btn {
+    background-color: red !important;
+}
+
+
+/* Overlay */
+
+.pharma-admin-overlay {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 250px;
+    width: calc(100% - 250px);
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.3);
+    z-index: 999;
+}
+
+.pharma-close-btn {
+    float: right;
+    cursor: pointer;
+    font-size: 20px;
+    color: red;
+}
+
+@media (max-width: 768px) {
+    .pharma-admin-sidebar {
+        width: 80px;
+    }
+    .pharma-admin-sidebar ul li span {
+        display: none;
+    }
+    .pharma-admin-main {
+        padding: 15px;
+    }
+}

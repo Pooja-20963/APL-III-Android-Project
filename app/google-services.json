@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "995070399186",
+    "project_id": "pharmapulse-9ae07",
+    "storage_bucket": "pharmapulse-9ae07.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:995070399186:android:b515f60398207b63b6130b",
+        "android_client_info": {
+          "package_name": "com.example.pharmaandroidapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAm8Ztby5ZPJFIH0AdYC_tL4h8HBACgvL0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
